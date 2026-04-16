@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../../Users/mphasis_nishants/source/repos/VFS.AgentService/VFS.Agent.Web/VFS.Agent.Web.csproj" />
+  <Project Path="VFS.Agent.Application/VFS.Agent.Application.csproj" />
+  <Project Path="VFS.Agent.Domain/VFS.Agent.Domain.csproj" />
+  <Project Path="VFS.Agent.Infrastructure/VFS.Agent.Infrastructure.csproj" />
+</Solution>

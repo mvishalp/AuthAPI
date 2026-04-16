@@ -1,0 +1,1437 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Vishal\\VFS.AgentService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\Controllers\\AgentController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9203E992-6A65-A282-0251-5F8940796A4A}|VFS.Agent.Domain\\VFS.Agent.Domain.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.domain\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9203E992-6A65-A282-0251-5F8940796A4A}|VFS.Agent.Domain\\VFS.Agent.Domain.csproj|solutionrelative:vfs.agent.domain\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9203E992-6A65-A282-0251-5F8940796A4A}|VFS.Agent.Domain\\VFS.Agent.Domain.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.domain\\entities\\agentregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9203E992-6A65-A282-0251-5F8940796A4A}|VFS.Agent.Domain\\VFS.Agent.Domain.csproj|solutionrelative:vfs.agent.domain\\entities\\agentregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3C022B6-0F28-B326-E7DE-ABE2AF79F43C}|VFS.Agent.Application\\VFS.Agent.Application.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.application\\common\\interfaces\\repositories\\iagentregistrationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3C022B6-0F28-B326-E7DE-ABE2AF79F43C}|VFS.Agent.Application\\VFS.Agent.Application.csproj|solutionrelative:vfs.agent.application\\common\\interfaces\\repositories\\iagentregistrationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3C022B6-0F28-B326-E7DE-ABE2AF79F43C}|VFS.Agent.Application\\VFS.Agent.Application.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.application\\dtos\\request\\agentregistrationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3C022B6-0F28-B326-E7DE-ABE2AF79F43C}|VFS.Agent.Application\\VFS.Agent.Application.csproj|solutionrelative:vfs.agent.application\\dtos\\request\\agentregistrationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3C022B6-0F28-B326-E7DE-ABE2AF79F43C}|VFS.Agent.Application\\VFS.Agent.Application.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.application\\common\\interfaces\\services\\iagentregistrationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3C022B6-0F28-B326-E7DE-ABE2AF79F43C}|VFS.Agent.Application\\VFS.Agent.Application.csproj|solutionrelative:vfs.agent.application\\common\\interfaces\\services\\iagentregistrationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3C022B6-0F28-B326-E7DE-ABE2AF79F43C}|VFS.Agent.Application\\VFS.Agent.Application.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.application\\services\\registeragentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3C022B6-0F28-B326-E7DE-ABE2AF79F43C}|VFS.Agent.Application\\VFS.Agent.Application.csproj|solutionrelative:vfs.agent.application\\services\\registeragentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\repositories\\db\\agentregistrationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\repositories\\db\\agentregistrationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3C022B6-0F28-B326-E7DE-ABE2AF79F43C}|VFS.Agent.Application\\VFS.Agent.Application.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.application\\dtos\\response\\agentregistrationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3C022B6-0F28-B326-E7DE-ABE2AF79F43C}|VFS.Agent.Application\\VFS.Agent.Application.csproj|solutionrelative:vfs.agent.application\\dtos\\response\\agentregistrationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsinsufficiencyprocessdtl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsinsufficiencyprocessdtl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfscustomerassistancecategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfscustomerassistancecategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsapplicantinsufficiency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsapplicantinsufficiency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsapplicantappointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsapplicantappointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsapplicantbiometric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsapplicantbiometric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsvscvisadurationdtl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsvscvisadurationdtl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfscustomerassistancedtl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfscustomerassistancedtl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsusertype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsusertype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsoperationtask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsoperationtask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfscustomerassistancesubcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfscustomerassistancesubcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsvscvisaentriesdtl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsvscvisaentriesdtl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsvastransactionhdr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsvastransactionhdr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsvasattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsvasattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsvscva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsvscva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsvschierarchynode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsvschierarchynode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsvscslothdr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsvscslothdr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsvscvisalistdtl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsvscvisalistdtl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsvsctokentransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsvsctokentransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsvscqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsvscqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsvscoperationchecklist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsvscoperationchecklist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsportofentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsportofentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsvisacategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsvisacategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsholidayvsc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsholidayvsc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsmodeoftransport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsmodeoftransport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsvsccounterinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsvsccounterinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsvsccashintransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsvsccashintransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsvisaentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsvisaentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsvisaduration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsvisaduration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsvisadocdtl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsvisadocdtl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfspreappointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfspreappointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsprepassport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsprepassport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsconsentdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsconsentdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsapplicanttax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsapplicanttax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfscustomerassistancehdr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfscustomerassistancehdr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsapplicantembassyfee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsapplicantembassyfee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsusersrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsusersrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsvsctoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsvsctoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsapplicantregistrationhdr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsapplicantregistrationhdr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfspreapplicantvisa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfspreapplicantvisa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsembassy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsembassy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsapplicantaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsapplicantaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsagentcountrydocumentmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsagentcountrydocumentmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsvisadochdr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsvisadochdr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsvscvisalisthdr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsvscvisalisthdr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsvsc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsvsc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsvisafeehdr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsvisafeehdr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfspreapplicant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfspreapplicant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfslanguage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfslanguage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfscountryvscvisacategorymapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfscountryvscvisacategorymapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfscountryvisamapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfscountryvisamapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfscurrency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfscurrency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfscountryvschdr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfscountryvschdr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfssubagentregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfssubagentregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfscountry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfscountry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsconsulate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsconsulate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfscitylanguagemapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfscitylanguagemapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsagentregistrationsupportdoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsagentregistrationsupportdoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfscity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfscity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3C022B6-0F28-B326-E7DE-ABE2AF79F43C}|VFS.Agent.Application\\VFS.Agent.Application.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.application\\common\\constant\\dateonlyjsonconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3C022B6-0F28-B326-E7DE-ABE2AF79F43C}|VFS.Agent.Application\\VFS.Agent.Application.csproj|solutionrelative:vfs.agent.application\\common\\constant\\dateonlyjsonconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\agentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\agentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3C022B6-0F28-B326-E7DE-ABE2AF79F43C}|VFS.Agent.Application\\VFS.Agent.Application.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.application\\common\\genericapiresponse\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3C022B6-0F28-B326-E7DE-ABE2AF79F43C}|VFS.Agent.Application\\VFS.Agent.Application.csproj|solutionrelative:vfs.agent.application\\common\\genericapiresponse\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3C022B6-0F28-B326-E7DE-ABE2AF79F43C}|VFS.Agent.Application\\VFS.Agent.Application.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.application\\dtos\\response\\response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3C022B6-0F28-B326-E7DE-ABE2AF79F43C}|VFS.Agent.Application\\VFS.Agent.Application.csproj|solutionrelative:vfs.agent.application\\dtos\\response\\response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\persistence\\entities\\vfsagentregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\persistence\\entities\\vfsagentregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.infrastructure\\vfs.agent.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{59DD5DF9-60EB-46C4-64F6-D90BA9D9C1B2}|VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj|solutionrelative:vfs.agent.infrastructure\\vfs.agent.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3C022B6-0F28-B326-E7DE-ABE2AF79F43C}|VFS.Agent.Application\\VFS.Agent.Application.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.application\\common\\constant\\statuscoderesponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3C022B6-0F28-B326-E7DE-ABE2AF79F43C}|VFS.Agent.Application\\VFS.Agent.Application.csproj|solutionrelative:vfs.agent.application\\common\\constant\\statuscoderesponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3C022B6-0F28-B326-E7DE-ABE2AF79F43C}|VFS.Agent.Application\\VFS.Agent.Application.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.application\\common\\model\\errorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3C022B6-0F28-B326-E7DE-ABE2AF79F43C}|VFS.Agent.Application\\VFS.Agent.Application.csproj|solutionrelative:vfs.agent.application\\common\\model\\errorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3C022B6-0F28-B326-E7DE-ABE2AF79F43C}|VFS.Agent.Application\\VFS.Agent.Application.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.application\\common\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3C022B6-0F28-B326-E7DE-ABE2AF79F43C}|VFS.Agent.Application\\VFS.Agent.Application.csproj|solutionrelative:vfs.agent.application\\common\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3C022B6-0F28-B326-E7DE-ABE2AF79F43C}|VFS.Agent.Application\\VFS.Agent.Application.csproj|c:\\vishal\\vfs.agentservice\\vfs.agent.application\\common\\exceptions\\badrequestexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3C022B6-0F28-B326-E7DE-ABE2AF79F43C}|VFS.Agent.Application\\VFS.Agent.Application.csproj|solutionrelative:vfs.agent.application\\common\\exceptions\\badrequestexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\Middleware\\LoggingMiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\VFS.Agent.Web.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\ServiceExtension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\Middleware\\ExceptionHandlingMiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\VFS.Agent.Web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Domain\\appsettings.json",
+              "RelativeDocumentMoniker": "VFS.Agent.Domain\\appsettings.json",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Domain\\appsettings.json",
+              "RelativeToolTip": "VFS.Agent.Domain\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-14T11:19:35.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AgentController.cs",
+              "DocumentMoniker": "C:\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\Controllers\\AgentController.cs",
+              "RelativeDocumentMoniker": "..\\..\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\Controllers\\AgentController.cs",
+              "ToolTip": "C:\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\Controllers\\AgentController.cs",
+              "RelativeToolTip": "..\\..\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\Controllers\\AgentController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAewBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T07:12:23.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "LoggingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\Middleware\\LoggingMiddleware.cs",
+              "RelativeDocumentMoniker": "..\\..\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\Middleware\\LoggingMiddleware.cs",
+              "ToolTip": "C:\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\Middleware\\LoggingMiddleware.cs",
+              "RelativeToolTip": "..\\..\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\Middleware\\LoggingMiddleware.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T10:58:37.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "..\\..\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\appsettings.json",
+              "ToolTip": "C:\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\appsettings.json",
+              "RelativeToolTip": "..\\..\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\appsettings.json",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-13T07:02:28.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\Program.cs",
+              "RelativeToolTip": "..\\..\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T07:02:51.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AgentRegistration.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Domain\\Entities\\AgentRegistration.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Domain\\Entities\\AgentRegistration.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Domain\\Entities\\AgentRegistration.cs",
+              "RelativeToolTip": "VFS.Agent.Domain\\Entities\\AgentRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T09:54:40.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IAgentRegistrationRepository.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Application\\Common\\Interfaces\\Repositories\\IAgentRegistrationRepository.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Application\\Common\\Interfaces\\Repositories\\IAgentRegistrationRepository.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Application\\Common\\Interfaces\\Repositories\\IAgentRegistrationRepository.cs",
+              "RelativeToolTip": "VFS.Agent.Application\\Common\\Interfaces\\Repositories\\IAgentRegistrationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T11:11:29.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AgentRegistrationRequest.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Application\\DTOs\\Request\\AgentRegistrationRequest.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Application\\DTOs\\Request\\AgentRegistrationRequest.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Application\\DTOs\\Request\\AgentRegistrationRequest.cs",
+              "RelativeToolTip": "VFS.Agent.Application\\DTOs\\Request\\AgentRegistrationRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T07:13:41.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IAgentRegistrationService.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Application\\Common\\Interfaces\\Services\\IAgentRegistrationService.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Application\\Common\\Interfaces\\Services\\IAgentRegistrationService.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Application\\Common\\Interfaces\\Services\\IAgentRegistrationService.cs",
+              "RelativeToolTip": "VFS.Agent.Application\\Common\\Interfaces\\Services\\IAgentRegistrationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T09:23:48.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegisterAgentServices.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Application\\Services\\RegisterAgentServices.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Application\\Services\\RegisterAgentServices.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Application\\Services\\RegisterAgentServices.cs",
+              "RelativeToolTip": "VFS.Agent.Application\\Services\\RegisterAgentServices.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAuwCkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T06:08:02.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AgentRegistrationRepository.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Repositories\\DB\\AgentRegistrationRepository.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Repositories\\DB\\AgentRegistrationRepository.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Repositories\\DB\\AgentRegistrationRepository.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Repositories\\DB\\AgentRegistrationRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAYwDUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T07:37:14.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "VFS.Agent.Web.http",
+              "DocumentMoniker": "C:\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\VFS.Agent.Web.http",
+              "RelativeDocumentMoniker": "..\\..\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\VFS.Agent.Web.http",
+              "ToolTip": "C:\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\VFS.Agent.Web.http",
+              "RelativeToolTip": "..\\..\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\VFS.Agent.Web.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-04-13T11:10:07.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AgentRegistrationDto.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Application\\DTOs\\Response\\AgentRegistrationDto.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Application\\DTOs\\Response\\AgentRegistrationDto.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Application\\DTOs\\Response\\AgentRegistrationDto.cs",
+              "RelativeToolTip": "VFS.Agent.Application\\DTOs\\Response\\AgentRegistrationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T07:22:30.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "VfsCustomerAssistanceCategory.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCustomerAssistanceCategory.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCustomerAssistanceCategory.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCustomerAssistanceCategory.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCustomerAssistanceCategory.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAIA8wBsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:53:19.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "VfsInsufficiencyProcessDtl.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsInsufficiencyProcessDtl.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsInsufficiencyProcessDtl.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsInsufficiencyProcessDtl.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsInsufficiencyProcessDtl.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAADgvxkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:53:58.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "VfsVa.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVa.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVa.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVa.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVa.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAIA4wCEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:54:41.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "VfsApplicantInsufficiency.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsApplicantInsufficiency.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsApplicantInsufficiency.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsApplicantInsufficiency.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsApplicantInsufficiency.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAIA8wBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:52:03.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "VfsApplicantAppointment.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsApplicantAppointment.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsApplicantAppointment.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsApplicantAppointment.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsApplicantAppointment.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAIA8wB0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:51:34.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "VfsApplicantBiometric.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsApplicantBiometric.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsApplicantBiometric.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsApplicantBiometric.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsApplicantBiometric.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAIA8wCEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:50:54.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "VfsVscVisaDurationDtl.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscVisaDurationDtl.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscVisaDurationDtl.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscVisaDurationDtl.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscVisaDurationDtl.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAIA8wBcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:50:50.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "VfsCustomerAssistanceDtl.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCustomerAssistanceDtl.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCustomerAssistanceDtl.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCustomerAssistanceDtl.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCustomerAssistanceDtl.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAIA8wCEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:50:18.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "VfsUserType.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsUserType.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsUserType.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsUserType.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsUserType.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAADgvxcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:50:11.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "VfsOperationTask.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsOperationTask.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsOperationTask.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsOperationTask.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsOperationTask.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAEwBkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:50:07.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "VfsCustomerAssistanceSubCategory.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCustomerAssistanceSubCategory.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCustomerAssistanceSubCategory.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCustomerAssistanceSubCategory.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCustomerAssistanceSubCategory.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAADgvxsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:49:33.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "VfsVscVisaEntriesDtl.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscVisaEntriesDtl.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscVisaEntriesDtl.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscVisaEntriesDtl.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscVisaEntriesDtl.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAADgvxkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:48:59.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "VfsVasTransactionHdr.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVasTransactionHdr.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVasTransactionHdr.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVasTransactionHdr.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVasTransactionHdr.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAIA8wBsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:48:56.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "VfsRole.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsRole.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsRole.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsRole.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsRole.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAADgvx0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:47:24.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "VfsVasAttribute.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVasAttribute.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVasAttribute.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVasAttribute.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVasAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:44:20.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "VfsVscHierarchyNode.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscHierarchyNode.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscHierarchyNode.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscHierarchyNode.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscHierarchyNode.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAIA8wBkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:43:43.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "VfsVscSlotHdr.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscSlotHdr.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscSlotHdr.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscSlotHdr.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscSlotHdr.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAIA8wCUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:43:13.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "VfsVscVisaListDtl.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscVisaListDtl.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscVisaListDtl.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscVisaListDtl.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscVisaListDtl.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAIA8wBkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:42:30.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "VfsVscVa.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscVa.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscVa.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscVa.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscVa.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAIA0wBcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:41:01.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "VfsVscTokenTransaction.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscTokenTransaction.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscTokenTransaction.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscTokenTransaction.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscTokenTransaction.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAIA8wCMAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:40:58.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "VfsVscQueue.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscQueue.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscQueue.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscQueue.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscQueue.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAIA8wB8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:40:31.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "VfsVscOperationChecklist.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscOperationChecklist.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscOperationChecklist.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscOperationChecklist.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscOperationChecklist.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAIA8wCcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:40:25.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "VfsPortOfEntry.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsPortOfEntry.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsPortOfEntry.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsPortOfEntry.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsPortOfEntry.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAIA8wBkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:40:19.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "VfsVisaCategory.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVisaCategory.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVisaCategory.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVisaCategory.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVisaCategory.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAIA+wCcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:40:13.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "VfsHolidayVsc.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsHolidayVsc.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsHolidayVsc.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsHolidayVsc.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsHolidayVsc.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAIA8wBcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:39:42.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "VfsModeOfTransport.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsModeOfTransport.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsModeOfTransport.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsModeOfTransport.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsModeOfTransport.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wBkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:39:35.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "VfsVscCounterInfo.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscCounterInfo.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscCounterInfo.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscCounterInfo.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscCounterInfo.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAIA4wB0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:39:02.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "VfsVscCashInTransaction.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscCashInTransaction.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscCashInTransaction.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscCashInTransaction.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscCashInTransaction.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAEwCsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:38:12.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "VfsVisaEntry.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVisaEntry.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVisaEntry.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVisaEntry.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVisaEntry.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAIA8wCEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:37:37.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "VfsVisaDuration.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVisaDuration.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVisaDuration.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVisaDuration.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVisaDuration.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAIA0wCEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:36:22.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "VfsVisaDocDtl.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVisaDocDtl.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVisaDocDtl.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVisaDocDtl.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVisaDocDtl.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAIA8wBsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:35:47.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "VfsPreAppointment.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsPreAppointment.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsPreAppointment.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsPreAppointment.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsPreAppointment.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAADgvyUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:35:41.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "VfsPrePassport.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsPrePassport.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsPrePassport.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsPrePassport.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsPrePassport.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAcwCcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:35:10.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "VfsConsentDetail.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsConsentDetail.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsConsentDetail.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsConsentDetail.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsConsentDetail.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAIA+wB8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:34:13.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "VfsApplicantTax.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsApplicantTax.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsApplicantTax.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsApplicantTax.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsApplicantTax.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAIA6wCkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:33:46.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "VfsCustomerAssistanceHdr.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCustomerAssistanceHdr.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCustomerAssistanceHdr.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCustomerAssistanceHdr.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCustomerAssistanceHdr.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAUwCMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:32:43.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "VfsApplicantEmbassyFee.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsApplicantEmbassyFee.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsApplicantEmbassyFee.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsApplicantEmbassyFee.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsApplicantEmbassyFee.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAUwC8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:32:08.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "VfsUsersRole.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsUsersRole.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsUsersRole.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsUsersRole.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsUsersRole.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAADgvx0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:31:10.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "VfsUser.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsUser.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsUser.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsUser.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsUser.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAcwCEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:30:35.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "VfsVscToken.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscToken.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscToken.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscToken.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscToken.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAEwD0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:28:03.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "VfsApplicantRegistrationHdr.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsApplicantRegistrationHdr.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsApplicantRegistrationHdr.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsApplicantRegistrationHdr.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsApplicantRegistrationHdr.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAArwG8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T16:18:58.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "VfsPreApplicantVisa.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsPreApplicantVisa.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsPreApplicantVisa.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsPreApplicantVisa.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsPreApplicantVisa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T12:07:57.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "VfsEmbassy.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsEmbassy.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsEmbassy.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsEmbassy.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsEmbassy.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAIA4wC0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T12:06:41.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "VfsApplicantAddress.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsApplicantAddress.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsApplicantAddress.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsApplicantAddress.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsApplicantAddress.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAIA8wCcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T12:06:35.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "VfsAgentCountryDocumentMapping.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsAgentCountryDocumentMapping.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsAgentCountryDocumentMapping.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsAgentCountryDocumentMapping.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsAgentCountryDocumentMapping.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAIA8wBkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T12:06:08.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "VfsVisaDocHdr.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVisaDocHdr.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVisaDocHdr.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVisaDocHdr.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVisaDocHdr.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAawCkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T12:05:26.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "VfsVscVisaListHdr.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscVisaListHdr.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscVisaListHdr.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscVisaListHdr.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVscVisaListHdr.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAEwCEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T12:04:40.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "VfsVsc.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVsc.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVsc.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVsc.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVsc.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAhwFkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T11:54:07.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "VfsVisaFeeHdr.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVisaFeeHdr.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVisaFeeHdr.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVisaFeeHdr.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsVisaFeeHdr.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAASwC0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T11:51:56.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "VfsPreApplicant.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsPreApplicant.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsPreApplicant.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsPreApplicant.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsPreApplicant.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAADgv08AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T11:47:41.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "VfsLanguage.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsLanguage.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsLanguage.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsLanguage.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsLanguage.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAIA8wB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T11:46:13.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "VfsCountryVisaMapping.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCountryVisaMapping.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCountryVisaMapping.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCountryVisaMapping.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCountryVisaMapping.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAIA8wBcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T11:45:11.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "VfsCurrency.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCurrency.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCurrency.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCurrency.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCurrency.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAhwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T11:38:26.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "VfsCountryVscVisaCategoryMapping.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCountryVscVisaCategoryMapping.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCountryVscVisaCategoryMapping.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCountryVscVisaCategoryMapping.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCountryVscVisaCategoryMapping.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAIA0wBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T11:38:15.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "VfsCountryVscHdr.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCountryVscHdr.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCountryVscHdr.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCountryVscHdr.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCountryVscHdr.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAIA8wBEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T11:38:05.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "VfsConsulate.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsConsulate.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsConsulate.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsConsulate.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsConsulate.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAIA8wB0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T11:36:12.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "VfsCityLanguageMapping.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCityLanguageMapping.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCityLanguageMapping.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCityLanguageMapping.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCityLanguageMapping.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAIA8wB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T11:35:46.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "VfsCountry.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCountry.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCountry.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCountry.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCountry.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAIA2wDYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T11:24:05.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "VfsSubAgentRegistration.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsSubAgentRegistration.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsSubAgentRegistration.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsSubAgentRegistration.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsSubAgentRegistration.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAIA0wBoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T08:45:17.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "VfsAgentRegistrationSupportDoc.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsAgentRegistrationSupportDoc.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsAgentRegistrationSupportDoc.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsAgentRegistrationSupportDoc.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsAgentRegistrationSupportDoc.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAIA8wCAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T11:22:51.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "ServiceExtension.cs",
+              "DocumentMoniker": "C:\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\ServiceExtension.cs",
+              "RelativeDocumentMoniker": "..\\..\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\ServiceExtension.cs",
+              "ToolTip": "C:\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\ServiceExtension.cs",
+              "RelativeToolTip": "..\\..\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\ServiceExtension.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T10:06:45.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "DateOnlyJsonConverter.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Application\\Common\\Constant\\DateOnlyJsonConverter.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Application\\Common\\Constant\\DateOnlyJsonConverter.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Application\\Common\\Constant\\DateOnlyJsonConverter.cs",
+              "RelativeToolTip": "VFS.Agent.Application\\Common\\Constant\\DateOnlyJsonConverter.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAnwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T07:06:43.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "VfsCity.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCity.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCity.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCity.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsCity.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAApwC4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T06:35:17.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "ExceptionHandlingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "..\\..\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ToolTip": "C:\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeToolTip": "..\\..\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T10:58:43.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "AgentDbContext.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\AgentDbContext.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\AgentDbContext.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\AgentDbContext.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\AgentDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T06:22:31.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Application\\Common\\GenericApiResponse\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Application\\Common\\GenericApiResponse\\ApiResponse.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Application\\Common\\GenericApiResponse\\ApiResponse.cs",
+              "RelativeToolTip": "VFS.Agent.Application\\Common\\GenericApiResponse\\ApiResponse.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAwwAQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T06:44:17.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "Response.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Application\\DTOs\\Response\\Response.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Application\\DTOs\\Response\\Response.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Application\\DTOs\\Response\\Response.cs",
+              "RelativeToolTip": "VFS.Agent.Application\\DTOs\\Response\\Response.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T06:56:15.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "VfsAgentRegistration.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsAgentRegistration.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsAgentRegistration.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsAgentRegistration.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Persistence\\Entities\\VfsAgentRegistration.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAUwDcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T06:32:39.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Program.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\Program.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\Program.cs",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T06:01:32.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\appsettings.json",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\appsettings.json",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\appsettings.json",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-13T08:43:36.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "VFS.Agent.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj",
+              "RelativeToolTip": "VFS.Agent.Infrastructure\\VFS.Agent.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-13T08:37:39.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "StatusCodeResponse.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Application\\Common\\Constant\\StatusCodeResponse.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Application\\Common\\Constant\\StatusCodeResponse.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Application\\Common\\Constant\\StatusCodeResponse.cs",
+              "RelativeToolTip": "VFS.Agent.Application\\Common\\Constant\\StatusCodeResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T07:03:21.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "ErrorResponse.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Application\\Common\\Model\\ErrorResponse.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Application\\Common\\Model\\ErrorResponse.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Application\\Common\\Model\\ErrorResponse.cs",
+              "RelativeToolTip": "VFS.Agent.Application\\Common\\Model\\ErrorResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T06:53:44.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Application\\Common\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Application\\Common\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Application\\Common\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "VFS.Agent.Application\\Common\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T06:52:21.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "BadRequestException.cs",
+              "DocumentMoniker": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Application\\Common\\Exceptions\\BadRequestException.cs",
+              "RelativeDocumentMoniker": "VFS.Agent.Application\\Common\\Exceptions\\BadRequestException.cs",
+              "ToolTip": "C:\\Vishal\\VFS.AgentService\\VFS.Agent.Application\\Common\\Exceptions\\BadRequestException.cs",
+              "RelativeToolTip": "VFS.Agent.Application\\Common\\Exceptions\\BadRequestException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T06:50:43.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "VFS.Agent.Web.csproj",
+              "DocumentMoniker": "C:\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\VFS.Agent.Web.csproj",
+              "RelativeDocumentMoniker": "..\\..\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\VFS.Agent.Web.csproj",
+              "ToolTip": "C:\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\VFS.Agent.Web.csproj",
+              "RelativeToolTip": "..\\..\\Users\\mphasis_nishants\\source\\VFS_Nishant\\VFS.Agent.Web\\VFS.Agent.Web.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-10T05:26:47.867Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

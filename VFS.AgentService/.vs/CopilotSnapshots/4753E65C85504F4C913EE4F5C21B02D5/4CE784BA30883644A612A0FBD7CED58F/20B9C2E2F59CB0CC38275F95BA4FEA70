@@ -1,0 +1,27 @@
+﻿using Microsoft.AspNetCore.Mvc;
+using MediatR;
+using VFS.Agent.Application.DTOs;
+using VFS.Agent.Application.Features.AgentRegistration;
+
+namespace VFS.Agent.Web.Controllers
+{
+    [ApiController]
+    [Route("api/[controller]")]
+    public class AgentController : ControllerBase
+    {
+        private readonly IMediator _mediator;
+
+        public AgentController(IMediator mediator)
+        {
+            _mediator = mediator;
+        }
+
+        [HttpPost("register")]
+        public async Task<IActionResult> Register([FromBody] AgentRegistrationDto dto)
+        {
+            var command = new RegisterAgentCommand { Agent = dto };
+            var agentId = await _mediator.Send(command);
+            return Ok(new { AgentId = agentId });
+        }
+    }
+}
